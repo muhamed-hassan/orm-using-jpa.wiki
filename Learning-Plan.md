@@ -14,7 +14,7 @@ Happy learning 😉
   - [What is Java persistence ?](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#What_is_Java_persistence?)
 
 * Lesson 2
-  - [Mapping](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Mapping)
+  - [Mapping](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Mapping) -> ([Annotation](https://en.wikibooks.org/wiki/Java_Programming/Annotations) based mapping is **preferred**)
     - [Tables](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Tables)
       - [Basic Attributes](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Basics)
       - [Identity, Primary Keys and Sequencing](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Identity)
