@@ -30,4 +30,5 @@ Happy learning 😉
 * Lesson 4
   - Data WRITE
     - [Persisting](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Persisting)
+    - [Transactions](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Transactions)
 
