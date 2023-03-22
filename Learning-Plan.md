@@ -1,3 +1,7 @@
+![Hibernate_logo_a](https://user-images.githubusercontent.com/17825804/226978372-49280cd5-2f6e-4c7f-af83-776202ace487.png)
+
+***
+
 Open lessons by order, then check the added links to start on.
 
 Happy learning 😉
