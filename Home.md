@@ -12,4 +12,8 @@
 
 * [Java Persistence API](https://en.wikibooks.org/wiki/Java_Persistence/Print_version)
 
+***
+
+Start on tutorials from [**here**](https://github.com/muhamed-hassan/orm-using-jpa/wiki/Learning-Plan).
+
 
