@@ -22,7 +22,12 @@ Happy learning 😉
       - [OneToMany](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#OneToMany)
       - [ManyToMany](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#ManyToMany)
 
-
-
 * Lesson 3
+  - Data READ
+    - [Querying](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Querying)
+    - [JPQL](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#JPQL_BNF)
+
+* Lesson 4
+  - Data WRITE
+    - [Persisting](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Persisting)
 
