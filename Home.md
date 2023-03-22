@@ -20,4 +20,6 @@
 
 Start on tutorials from [**here**](https://github.com/muhamed-hassan/orm-using-jpa/wiki/Learning-Plan).
 
+Paper and pen mates 😇 before moving on to apply on real world application.
+
 
