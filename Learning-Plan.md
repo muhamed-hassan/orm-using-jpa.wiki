@@ -10,5 +10,19 @@ Happy learning 😉
   - [What is Java persistence ?](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#What_is_Java_persistence?)
 
 * Lesson 2
+  - [Mapping](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Mapping)
+    - [Tables](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Tables)
+      - [Basic Attributes](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Basics)
+      - [Identity, Primary Keys and Sequencing](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Identity)
+      - [Inheritance](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Inheritance)
+      - [Embeddables (Aggregates, Composite or Component Objects)](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Embeddables)
+    - [Relationships](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Relationships)
+      - [OneToOne](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#OneToOne)
+      - [ManyToOne](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#ManyToOne)
+      - [OneToMany](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#OneToMany)
+      - [ManyToMany](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#ManyToMany)
+
+
 
 * Lesson 3
+
