@@ -9,6 +9,7 @@
 # References:
 
 * [Object Relational Mapping](https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping)
-  - Used in real life work via [JPA](https://en.wikibooks.org/wiki/Java_Persistence/What_is_JPA%3F)
+
+* [Java Persistence API](https://en.wikibooks.org/wiki/Java_Persistence/Print_version)
 
 
