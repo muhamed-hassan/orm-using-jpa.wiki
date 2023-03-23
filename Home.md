@@ -29,4 +29,5 @@ Paper 📃 and pen 🖊 mates 😇 before moving on to apply on real world appli
 ### Objective:
 Is to qualify yourself using paper and pen as much as you can before start applying those stuff on [spring-boot](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot) applications based.
 
+![spring](https://user-images.githubusercontent.com/17825804/227116737-08f29321-44e2-44bf-a5d5-a08b63439ed3.png)
 
