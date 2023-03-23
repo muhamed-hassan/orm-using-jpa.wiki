@@ -24,4 +24,9 @@ Start on tutorials from [**here**](https://github.com/muhamed-hassan/orm-using-j
 
 Paper 📃 and pen 🖊 mates 😇 before moving on to apply on real world application.
 
+***
+
+### Objective:
+Is to qualify yourself using paper and pen as much as you can before start applying those stuff on spring-boot applications based.
+
 
