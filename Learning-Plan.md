@@ -20,7 +20,7 @@ Happy learning 😉
       - [Identity, Primary Keys and Sequencing](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Identity)
       - [Inheritance](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Inheritance)
       - [Embeddables (Aggregates, Composite or Component Objects)](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Embeddables)
-    - [Relationships](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Relationships)
+    - [Relationships](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Relationships) -> (Unidirectional association usage is **preferred**)
       - [OneToOne](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#OneToOne)
       - [ManyToOne](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#ManyToOne)
       - [OneToMany](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#OneToMany)
