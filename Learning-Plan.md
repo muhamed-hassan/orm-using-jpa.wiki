@@ -1,5 +1,9 @@
 ![Hibernate_logo_a](https://user-images.githubusercontent.com/17825804/226978372-49280cd5-2f6e-4c7f-af83-776202ace487.png)
 
+For short, **Hibernate** is the reference implementation of ORM specs to Java applications which has set JPA as a standard interface of ORM but without implementation. So do not bother yourself with this missy bull shit, because you'll get distracted from a ton of hell fake reference implementation. 
+
+**Reference implementation:** can be interpreted as a concrete function which forced to implement an abstract function via a certain contract.
+
 ***
 
 Open lessons by order, then check the added links to start on.
