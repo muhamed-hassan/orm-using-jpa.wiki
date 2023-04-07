@@ -40,5 +40,5 @@ Happy learning 😉
     - [Persisting (insert, update, delete)](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Persisting)
     - [Transactions](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Transactions)
     - [Locking](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Locking)
-      - [Optimistic Concurrency Control](https://en.wikipedia.org/wiki/Optimistic_concurrency_control)
+      - [Optimistic Concurrency Control **is preferred**](https://en.wikipedia.org/wiki/Optimistic_concurrency_control)
 
