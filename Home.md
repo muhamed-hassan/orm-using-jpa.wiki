@@ -16,7 +16,7 @@
 
 * [Java Persistence API](https://en.wikibooks.org/wiki/Java_Persistence/Print_version)
 
-* [Spring Data JPA - Reference Documentation](https://docs.spring.io/spring-data/jpa/docs/current/reference/html/)
+* [Spring Data JPA](https://docs.spring.io/spring-data/jpa/docs/current/reference/html/)
 
 ***
 
