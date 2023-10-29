@@ -21,6 +21,7 @@ Happy learning 😉
   - [Mapping](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Mapping) -> ([Annotation](https://en.wikibooks.org/wiki/Java_Programming/Annotations) based mapping is **preferred**)
     - [Tables](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Tables)
       - [Basic Attributes](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Basics)
+        - Nice to re-check [data types](https://en.wikipedia.org/wiki/Data_type) in computer science
       - [Identity, Primary Keys and Sequencing](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Identity)
       - [Inheritance](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Inheritance)
       - [Embeddables (Aggregates, Composite or Component Objects)](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Embeddables)
