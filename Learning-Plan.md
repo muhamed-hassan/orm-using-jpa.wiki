@@ -18,14 +18,14 @@ Happy learning 😉
   - [What is Java persistence ?](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#What_is_Java_persistence?)
 
 * Lesson 2
-  - [Mapping](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Mapping) -> ([Annotation](https://en.wikibooks.org/wiki/Java_Programming/Annotations) based mapping is **preferred**)
+  - [Mapping](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Mapping) -> ([Annotation](https://en.wikibooks.org/wiki/Java_Programming/Annotations) based mapping is **preferred** because of its simplicity)
     - [Tables](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Tables)
       - [Basic Attributes](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Basics)
         - Nice to re-check [data types](https://en.wikipedia.org/wiki/Data_type) in computer science
       - [Identity, Primary Keys and Sequencing](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Identity)
       - [Inheritance](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Inheritance)
       - [Embeddables (Aggregates, Composite or Component Objects)](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Embeddables)
-    - [Relationships](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Relationships) -> (Unidirectional association usage is **preferred**)
+    - [Relationships](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Relationships) -> (Unidirectional association usage is **preferred** because of its low overhead and it covers most of use cases based on your design. DO NOT FUCKEN [OVER-ENGINEER](https://en.wikipedia.org/wiki/Overengineering) anything, follow [KISS](https://en.wikipedia.org/wiki/KISS_principle) as much as you can)
       - [OneToOne](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#OneToOne)
       - [ManyToOne](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#ManyToOne)
       - [OneToMany](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#OneToMany)
