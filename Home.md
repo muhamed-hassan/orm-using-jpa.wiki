@@ -39,6 +39,7 @@ Is to qualify yourself using paper and pen as much as you can before start apply
 * Used [library](https://docs.spring.io/spring-data/jpa/reference/jpa.html) from spring-framework.
 
 * JPA implemented in this [repository](https://github.com/muhamed-hassan/customer-service-api)
+  - [How **MySQL driver** is added besides **spring-boot-starter-data-jpa** library into the project](https://github.com/muhamed-hassan/customer-service-api/blob/master/pom.xml)
   - [Schema.sql](https://github.com/muhamed-hassan/customer-service-api/blob/master/db/schema.sql)
   - [Mapped JPA entities](https://github.com/muhamed-hassan/customer-service-api/tree/master/src/main/java/com/poc/persistence/entities)
   - [Repository for each primary entity](https://github.com/muhamed-hassan/customer-service-api/tree/master/src/main/java/com/poc/persistence/repositories)
