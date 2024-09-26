@@ -27,7 +27,19 @@ Paper 📃 and pen 🖊 mates 😇 before moving on to apply on real world appli
 ***
 
 ### Objective:
+
 Is to qualify yourself using paper and pen as much as you can before start applying those stuff on [spring-boot](https://en.wikipedia.org/wiki/Spring_Framework#Spring_Boot) applications based.
 
 ![spring](https://user-images.githubusercontent.com/17825804/227116737-08f29321-44e2-44bf-a5d5-a08b63439ed3.png)
 
+***
+
+### Real world example utilizing spring-framework:
+
+* Used [library](https://docs.spring.io/spring-data/jpa/reference/jpa.html) from spring-framework.
+
+* JPA implemented in this [repository](https://github.com/muhamed-hassan/customer-service-api)
+  - [Schema.sql](https://github.com/muhamed-hassan/customer-service-api/blob/master/db/schema.sql)
+  - [Mapped JPA entities](https://github.com/muhamed-hassan/customer-service-api/tree/master/src/main/java/com/poc/persistence/entities)
+  - [Repository for each primary entity](https://github.com/muhamed-hassan/customer-service-api/tree/master/src/main/java/com/poc/persistence/repositories)
+  - [Implemented business logic utilizing those repositories](https://github.com/muhamed-hassan/customer-service-api/blob/master/src/main/java/com/poc/domain/UserService.java)
