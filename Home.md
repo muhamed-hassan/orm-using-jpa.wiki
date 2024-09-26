@@ -40,7 +40,8 @@ Is to qualify yourself using paper and pen as much as you can before start apply
 
 * JPA implemented in this [repository](https://github.com/muhamed-hassan/customer-service-api)
   - [How **MySQL driver** is added besides **spring-boot-starter-data-jpa** library into the project](https://github.com/muhamed-hassan/customer-service-api/blob/master/pom.xml)
-  - [How DB connection is made to the app](https://github.com/muhamed-hassan/customer-service-api/blob/master/src/main/resources/application.properties)
+    - ![Screenshot 2024-09-26 131646](https://github.com/user-attachments/assets/afc02de1-9607-4831-9ec1-e3bfa3060a5d)
+  - [How **DB connection** is made to the app](https://github.com/muhamed-hassan/customer-service-api/blob/master/src/main/resources/application.properties)
   - [Schema.sql](https://github.com/muhamed-hassan/customer-service-api/blob/master/db/schema.sql)
   - [Mapped JPA entities](https://github.com/muhamed-hassan/customer-service-api/tree/master/src/main/java/com/poc/persistence/entities)
   - [Repository for each primary entity](https://github.com/muhamed-hassan/customer-service-api/tree/master/src/main/java/com/poc/persistence/repositories)
