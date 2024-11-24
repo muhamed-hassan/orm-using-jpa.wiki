@@ -24,6 +24,8 @@ Start on tutorials from [**here**](https://github.com/muhamed-hassan/orm-using-j
 
 Paper 📃 and pen 🖊 mates 😇 before moving on to apply on real world application.
 
+![giphy-1](https://github.com/user-attachments/assets/04a3a958-a031-4e2d-b88d-08664f8d3660)
+
 ***
 
 ### Objective:
