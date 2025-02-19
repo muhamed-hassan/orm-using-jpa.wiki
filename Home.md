@@ -18,6 +18,8 @@
 
 * [Spring Data JPA](https://docs.spring.io/spring-data/jpa/docs/current/reference/html/)
 
+* [Check JPA section](https://github.com/muhamed-hassan/references-in-java-backend/wiki)
+
 ***
 
 Start on tutorials from [**here**](https://github.com/muhamed-hassan/orm-using-jpa/wiki/Learning-Plan).
