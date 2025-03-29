@@ -1,7 +1,3 @@
-![1660360662172](https://user-images.githubusercontent.com/17825804/226978751-677f7d18-f477-4c8e-b219-2f81f38bc5d8.png)
-
-***
-
 # Prerequisites:
 
 * [Base theories to Java Developers [Backend]](https://github.com/muhamed-hassan/safe_planet/wiki/Base-theories-to-Java-Developers-%5BBackend%5D)
