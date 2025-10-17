@@ -1,4 +1,4 @@
-![Hibernate_logo_a](https://user-images.githubusercontent.com/17825804/226978372-49280cd5-2f6e-4c7f-af83-776202ace487.png)
+![54810-nature-mountain-lake-Moraine_Lake-Canada](https://github.com/user-attachments/assets/86fabb46-d6ab-456b-823f-5332e6f2172d)
 
 For short, **Hibernate** is the `ONLY` reference implementation of ORM specs to Java applications which has set JPA as a standard interface of ORM but without implementation via [**Sun Microsystems**](https://en.wikipedia.org/wiki/Sun_Microsystems). So do not bother yourself 😇 with this missy bull shit 💩, because you'll get distracted from a [ton of hell fake 👽 👾 🤖 🤡 😈 😼 🔥 reference implementations](https://github.com/muhamed-hassan/orm-using-jpa/wiki/Fake-JPA-reference-implementations). 
 
