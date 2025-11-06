@@ -8,6 +8,8 @@ For short, **Hibernate** is the `ONLY` reference implementation of ORM specs to 
 
 Open lessons by order, then check the added links to start on.
 
+[Check the references section](https://github.com/muhamed-hassan/orm-using-jpa/wiki#references) to get more information about the required topics.
+
 Happy learning 😉
 
 ***
