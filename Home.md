@@ -12,8 +12,6 @@
 
 * [ObjectDB](https://www.objectdb.com)
 
-* [Object Relational Mapping](https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping)
-
 * [Java Persistence API](https://en.wikibooks.org/wiki/Java_Persistence/Print_version)
 
 * [Spring Data JPA](https://docs.spring.io/spring-data/jpa/docs/current/reference/html/)
