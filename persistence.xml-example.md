@@ -10,6 +10,8 @@
 
         <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
 
+        <jta-data-source>datasource/jtaName</jta-data-source>
+
         <!-- Managed classes (entities) annotated by @Entity -->
         <class>com.example.model.MyEntity</class>
         <class>com.example.model.AnotherEntity</class>
