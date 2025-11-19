@@ -17,10 +17,10 @@ Happy learning 😉
   - [What is ORM?](https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping)
 
 * Lesson 2
-  - Mapping DB tables into java classes that are called entities -> (Annotation based mapping is **preferred** because of its simplicity)
-    - [Table](https://en.wikipedia.org/wiki/Table_(database))
-      - [Primary key](https://en.wikipedia.org/wiki/Primary_key)
-      - Basic attributes
+  - Mapping DB tables into java classes -> (Annotation based mapping is **preferred** because of its simplicity)
+    - [Table](https://en.wikipedia.org/wiki/Table_(database)) => @Table, @Entity
+      - [Primary key](https://en.wikipedia.org/wiki/Primary_key) => @Id, @GeneratedValue(strategy = GenerationType.IDENTITY)
+      - Basic attributes => @Column
         - Nice to re-check [data types](https://en.wikipedia.org/wiki/Data_type) in computer science
       - Embeddables 
     - [Relationship](https://en.wikipedia.org/wiki/Relation_(database)) -> (Unidirectional association usage is **preferred** because of its low overhead and it covers most of use cases based on your design. DO NOT FUCKEN [OVER-ENGINEER](https://en.wikipedia.org/wiki/Overengineering) anything, follow [KISS](https://en.wikipedia.org/wiki/KISS_principle) as much as you can)
@@ -43,6 +43,15 @@ Happy learning 😉
     - [What is a DB transaction?](https://en.wikipedia.org/wiki/Database_transaction)
       - [Locking](https://en.wikipedia.org/wiki/Record_locking)
         - [Optimistic Concurrency Control **is preferred**](https://en.wikipedia.org/wiki/Optimistic_concurrency_control)
+
+* Lesson 5
+  - Application configuration:
+    - Java EE framework environment
+      - Configuring persistence.xml to be able to inject the [EntityManager](https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html) later via [@PersistenceContext](https://docs.oracle.com/javaee/7/api/javax/persistence/PersistenceContext.html)
+    - Spring framework environment
+      - Configuring applicationContext.xml to be able to inject the [EntityManager](https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html) later via @Autowired
+      - Spring Boot environment
+        - Configuring application.properties to be able to inject the [EntityManager](https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html) later via @Autowired
 
 ***
 
