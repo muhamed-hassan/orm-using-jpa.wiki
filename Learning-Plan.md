@@ -17,7 +17,7 @@ Happy learning 😉
   - [What is ORM?](https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping)
 
 * Lesson 2
-  - Mapping DB tables into java classes that are called entities -> ([Annotation](https://en.wikibooks.org/wiki/Java_Programming/Annotations) based mapping is **preferred** because of its simplicity)
+  - Mapping DB tables into java classes that are called entities -> (Annotation based mapping is **preferred** because of its simplicity)
     - [Table](https://en.wikipedia.org/wiki/Table_(database))
       - [Primary key](https://en.wikipedia.org/wiki/Primary_key)
       - Basic attributes
