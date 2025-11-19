@@ -48,7 +48,7 @@ Happy learning 😉
 * Lesson 5
   - Application configuration:
     - Java EE framework environment
-      - Configuring persistence.xml to be able to inject the [EntityManager](https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html) later via [@PersistenceContext](https://docs.oracle.com/javaee/7/api/javax/persistence/PersistenceContext.html)
+      - Configuring [persistence.xml](https://github.com/muhamed-hassan/orm-using-jpa/wiki/persistence.xml-example) to be able to inject the [EntityManager](https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html) later via [@PersistenceContext](https://docs.oracle.com/javaee/7/api/javax/persistence/PersistenceContext.html)
     - Spring framework environment
       - Configuring applicationContext.xml to be able to inject the [EntityManager](https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html) later via @Autowired
       - Spring Boot environment
