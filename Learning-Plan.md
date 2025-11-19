@@ -22,13 +22,11 @@ Happy learning 😉
       - [Primary key](https://en.wikipedia.org/wiki/Primary_key) => @Id, @GeneratedValue(strategy = GenerationType.IDENTITY)
       - Basic attributes => @Column
         - Nice to re-check [data types](https://en.wikipedia.org/wiki/Data_type) in computer science
-      - Embeddables 
+      - Embeddables => @Embeddable, @Embedded 
     - [Relationship](https://en.wikipedia.org/wiki/Relation_(database)) -> (Unidirectional association usage is **preferred** because of its low overhead and it covers most of use cases based on your design. DO NOT FUCKEN [OVER-ENGINEER](https://en.wikipedia.org/wiki/Overengineering) anything, follow [KISS](https://en.wikipedia.org/wiki/KISS_principle) as much as you can)
       - [Foreign key](https://en.wikipedia.org/wiki/Foreign_key)
       - Association types
-        - @OneToOne
-        - @ManyToOne
-        - @OneToMany
+        - Those annotations [@ManyToOne](https://docs.oracle.com/javaee/7/api/javax/persistence/ManyToOne.html), [@JoinColumn](https://docs.oracle.com/javaee/6/api/javax/persistence/JoinColumn.html) are added at the owning entity side where the fk resides
         - @ManyToMany
 
 * Lesson 3
