@@ -10,13 +10,15 @@
 
 # References:
 
+* [JPA 2.0](https://github.com/user-attachments/files/23625944/JPA.2.0.pdf)
+
 * [ObjectDB](https://www.objectdb.com)
 
-* [Java Persistence API](https://en.wikibooks.org/wiki/Java_Persistence/Print_version)
+* [Check JPA section](https://github.com/muhamed-hassan/references-in-java-backend/wiki)
 
 * [Spring Data JPA](https://docs.spring.io/spring-data/jpa/docs/current/reference/html/)
 
-* [Check JPA section](https://github.com/muhamed-hassan/references-in-java-backend/wiki)
+* [Java Persistence API](https://en.wikibooks.org/wiki/Java_Persistence/Print_version)
 
 ***
 
