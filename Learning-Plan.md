@@ -17,7 +17,8 @@ Happy learning 😉
 ### Lessons:
 
 * Lesson 1
-  - [What is Java persistence API?](https://en.wikipedia.org/wiki/Jakarta_Persistence?)
+  - [What is JPA?](https://en.wikipedia.org/wiki/Jakarta_Persistence?)
+  - [What is ORM?](https://en.wikipedia.org/wiki/Object%E2%80%93relational_mapping)
 
 * Lesson 2
   - Mapping DB tables into java classes that are called entities -> ([Annotation](https://en.wikibooks.org/wiki/Java_Programming/Annotations) based mapping is **preferred** because of its simplicity)
