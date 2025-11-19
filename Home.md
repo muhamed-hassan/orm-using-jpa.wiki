@@ -14,7 +14,11 @@
 
 * [ObjectDB](https://www.objectdb.com)
 
-* [Check JPA section](https://github.com/muhamed-hassan/references-in-java-backend/wiki)
+* [Pro JPA 2 in Java EE 8, 3rd Edition](https://github.com/user-attachments/files/18755060/Keith.M.Schincariol.M.Nardone.M.-.Pro.JPA.2.in.Java.EE.8.3rd.Edition.-.2018.pdf)
+
+* [High Performance Java Persistence](https://github.com/user-attachments/files/18813912/High-Performance.Java.Persistence.pdf)
+
+* [Mastering the Java™ Persistence API](https://github.com/user-attachments/files/18813918/Mastering-the-Java.-Persistence-API.pdf)
 
 * [Spring Data JPA](https://docs.spring.io/spring-data/jpa/docs/current/reference/html/)
 
