@@ -6,11 +6,11 @@
              xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/persistence
                                  http://xmlns.jcp.org/xml/ns/persistence/persistence_2_2.xsd">
 
-    <persistence-unit name="myPersistenceUnit" transaction-type="JTA">
+    <persistence-unit name="<PERSISTENT_UNIT_NAME>" transaction-type="JTA">
 
         <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
 
-        <jta-data-source>datasource/datasourceName</jta-data-source>
+        <jta-data-source>JNDI_NAME_OF_THE_DEFINED_DATASOURCE</jta-data-source>
 
         <!-- Managed classes (entities) annotated by @Entity -->
         <!-- Enables auto discovery of persistent classes, -->
