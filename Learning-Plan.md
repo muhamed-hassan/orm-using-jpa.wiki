@@ -26,8 +26,12 @@ Happy learning 😉
     - [Relationship](https://en.wikipedia.org/wiki/Relation_(database)) -> (Unidirectional association usage is **preferred** because of its low overhead and it covers most of use cases based on your design. DO NOT FUCKEN [OVER-ENGINEER](https://en.wikipedia.org/wiki/Overengineering) anything, follow [KISS](https://en.wikipedia.org/wiki/KISS_principle) as much as you can)
       - [Foreign key](https://en.wikipedia.org/wiki/Foreign_key)
       - Association types
-        - Those annotations [@ManyToOne](https://docs.oracle.com/javaee/7/api/javax/persistence/ManyToOne.html), [@JoinColumn](https://docs.oracle.com/javaee/6/api/javax/persistence/JoinColumn.html)(name = "fk", referencedColumnName = "pk") are added at the owning entity side where the fk resides
-        - @ManyToMany
+        - Mapping of many-to-one-relationship (Those annotations are added at the owning entity side where the fk resides):
+          -  [@ManyToOne](https://docs.oracle.com/javaee/7/api/javax/persistence/ManyToOne.html), 
+          - [@JoinColumn](https://docs.oracle.com/javaee/6/api/javax/persistence/JoinColumn.html)(name = "fk", referencedColumnName = "pk") 
+        - Mapping of many-to-many-relationship [bridge table]
+          - [@ManyToMany](https://docs.oracle.com/javaee/7/api/javax/persistence/ManyToMany.html), 
+          - [@JoinTable](https://docs.oracle.com/javaee/7/api/javax/persistence/JoinTable.html)( name = "<NAME_OF_THE_JOIN_TABLE>", joinColumns = @JoinColumn(name = "<FK_TO_THE_1ST_TABLE>", referencedColumnName = "<ID_OF_THE_1ST_TABLE>"), inverseJoinColumns = @JoinColumn(name = "<FK_TO_THE_2ND_TABLE>", referencedColumnName = "<ID_OF_THE_2ND_TABLE>") )
 
 * Lesson 3
   - Data READ
