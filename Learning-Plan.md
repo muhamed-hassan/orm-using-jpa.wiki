@@ -1,9 +1,5 @@
 ![54810-nature-mountain-lake-Moraine_Lake-Canada](https://github.com/user-attachments/assets/86fabb46-d6ab-456b-823f-5332e6f2172d)
 
-For short, **Hibernate** is the `ONLY` reference implementation of ORM specs to Java applications which has set JPA as a standard interface of ORM but without implementation via [**Sun Microsystems**](https://en.wikipedia.org/wiki/Sun_Microsystems). So do not bother yourself 😇 with this missy bull shit 💩, because you'll get distracted from a [ton of hell fake 👽 👾 🤖 🤡 😈 😼 🔥 reference implementations](https://github.com/muhamed-hassan/orm-using-jpa/wiki/Fake-JPA-reference-implementations). 
-
-**Reference implementation:** can be interpreted as a concrete function which forced to implement an abstract function via a certain contract.
-
 ***
 
 Open lessons by order, then check the added links to start on.
@@ -48,3 +44,6 @@ Happy learning 😉
       - [Locking](https://en.wikipedia.org/wiki/Record_locking)
         - [Optimistic Concurrency Control **is preferred**](https://en.wikipedia.org/wiki/Optimistic_concurrency_control)
 
+***
+
+![pers+cont](https://github.com/user-attachments/assets/6d0062ac-bf90-4068-93ff-e0f35d64ea2c)
