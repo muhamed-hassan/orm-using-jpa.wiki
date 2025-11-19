@@ -17,31 +17,31 @@ Happy learning 😉
 ### Lessons:
 
 * Lesson 1
-  - [What is Java persistence ?](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#What_is_Java_persistence?)
+  - [What is Java persistence API?](https://en.wikipedia.org/wiki/Jakarta_Persistence?)
 
 * Lesson 2
-  - [Mapping](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Mapping) -> ([Annotation](https://en.wikibooks.org/wiki/Java_Programming/Annotations) based mapping is **preferred** because of its simplicity)
-    - [Tables](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Tables)
-      - [Basic Attributes](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Basics)
+  - Mapping DB tables into java classes that are called entities -> ([Annotation](https://en.wikibooks.org/wiki/Java_Programming/Annotations) based mapping is **preferred** because of its simplicity)
+    - [Table](https://en.wikipedia.org/wiki/Table_(database))
+      - [Primary key](https://en.wikipedia.org/wiki/Primary_key)
+      - Basic attributes
         - Nice to re-check [data types](https://en.wikipedia.org/wiki/Data_type) in computer science
-      - [Identity, Primary Keys and Sequencing](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Identity)
-      - [Inheritance](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Inheritance)
-      - [Embeddables (Aggregates, Composite or Component Objects)](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Embeddables)
-    - [Relationships](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Relationships) -> (Unidirectional association usage is **preferred** because of its low overhead and it covers most of use cases based on your design. DO NOT FUCKEN [OVER-ENGINEER](https://en.wikipedia.org/wiki/Overengineering) anything, follow [KISS](https://en.wikipedia.org/wiki/KISS_principle) as much as you can)
-      - [OneToOne](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#OneToOne)
-      - [ManyToOne](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#ManyToOne)
-      - [OneToMany](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#OneToMany)
-      - [ManyToMany](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#ManyToMany)
+      - Embeddables 
+    - [Relationship](https://en.wikipedia.org/wiki/Relation_(database)) -> (Unidirectional association usage is **preferred** because of its low overhead and it covers most of use cases based on your design. DO NOT FUCKEN [OVER-ENGINEER](https://en.wikipedia.org/wiki/Overengineering) anything, follow [KISS](https://en.wikipedia.org/wiki/KISS_principle) as much as you can)
+      - [Foreign key](https://en.wikipedia.org/wiki/Foreign_key)
+      - Association types
+        - @OneToOne
+        - @ManyToOne
+        - @OneToMany
+        - @ManyToMany
 
 * Lesson 3
   - Data READ
-    - [Querying](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Querying)
-    - [JPQL](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#JPQL_BNF)
+    - Querying data via [JPQL](https://en.wikipedia.org/wiki/Jakarta_Persistence_Query_Language)
 
 * Lesson 4
   - Data WRITE
-    - [Persisting (insert, update, delete)](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Persisting)
-    - [Transactions](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Transactions)
-    - [Locking](https://en.wikibooks.org/wiki/Java_Persistence/Print_version#Locking)
-      - [Optimistic Concurrency Control **is preferred**](https://en.wikipedia.org/wiki/Optimistic_concurrency_control)
+    - Persisting data via (insert, update, delete)
+    - [What is a DB transaction?](https://en.wikipedia.org/wiki/Database_transaction)
+      - [Locking](https://en.wikipedia.org/wiki/Record_locking)
+        - [Optimistic Concurrency Control **is preferred**](https://en.wikipedia.org/wiki/Optimistic_concurrency_control)
 
