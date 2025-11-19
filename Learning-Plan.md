@@ -52,4 +52,4 @@ Happy learning 😉
     - Spring framework environment
       - Configuring applicationContext.xml to be able to inject the [EntityManager](https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html) later via @Autowired
       - Spring Boot environment
-        - Configuring application.properties to be able to inject the [EntityManager](https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html) later via @Autowired
+        - Configuring [application.properties](https://github.com/muhamed-hassan/orm-using-jpa/wiki/application.properties-example) to be able to inject the [EntityManager](https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html) later via @Autowired
