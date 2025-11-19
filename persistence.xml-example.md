@@ -20,9 +20,9 @@
         <properties>
             <!-- Database connection properties -->
             <property name="javax.persistence.jdbc.driver" value="com.mysql.jdbc.Driver"/>
-            <property name="javax.persistence.jdbc.url" value="jdbc:mysql://localhost:3306/databaseName"/>
-            <property name="javax.persistence.jdbc.user" value="root"/>
-            <property name="javax.persistence.jdbc.password" value="root"/>
+            <property name="javax.persistence.jdbc.url" value="jdbc:mysql://<DNS_OF_DATABASE_SERVER>/<DATABASE_NAME>"/>
+            <property name="javax.persistence.jdbc.user" value="<USERNAME>"/>
+            <property name="javax.persistence.jdbc.password" value="<PASSWORD>"/>
         </properties>
 
     </persistence-unit>
