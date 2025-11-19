@@ -40,6 +40,7 @@ Happy learning 😉
     - Persisting data via (insert, update, delete)
       - What is the persistence context?
         - What is a managed entity?
+        - [What is the entity life cycle?](https://github.com/muhamed-hassan/orm-using-jpa/wiki/Entity-lifecycle)
     - [What is a DB transaction?](https://en.wikipedia.org/wiki/Database_transaction)
       - [Locking](https://en.wikipedia.org/wiki/Record_locking)
         - [Optimistic Concurrency Control **is preferred**](https://en.wikipedia.org/wiki/Optimistic_concurrency_control)
