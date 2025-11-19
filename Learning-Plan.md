@@ -42,6 +42,7 @@ Happy learning 😉
     - [What is a DB transaction?](https://en.wikipedia.org/wiki/Database_transaction)
       - [Locking](https://en.wikipedia.org/wiki/Record_locking)
         - [Optimistic Concurrency Control **is preferred**](https://en.wikipedia.org/wiki/Optimistic_concurrency_control)
+        - [@Version](https://docs.oracle.com/javaee/7/api/javax/persistence/Version.html)
 
 * Lesson 5
   - Application configuration:
