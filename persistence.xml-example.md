@@ -13,8 +13,9 @@
         <jta-data-source>datasource/datasourceName</jta-data-source>
 
         <!-- Managed classes (entities) annotated by @Entity -->
-        <class>com.example.model.MyEntity</class>
-        <class>com.example.model.AnotherEntity</class>
+        <!-- Enables auto discovery of persistent classes, -->
+        <!-- otherwise they must be listed using <class>  -->
+        <exclude-unlisted-classes>false</exclude-unlisted-classes>
 
         <properties>
             <!-- Database connection properties -->
