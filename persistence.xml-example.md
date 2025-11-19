@@ -10,7 +10,7 @@
 
         <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
 
-        <jta-data-source>datasource/jtaName</jta-data-source>
+        <jta-data-source>datasource/datasourceName</jta-data-source>
 
         <!-- Managed classes (entities) annotated by @Entity -->
         <class>com.example.model.MyEntity</class>
@@ -25,5 +25,6 @@
         </properties>
 
     </persistence-unit>
+
 </persistence>
 ```
