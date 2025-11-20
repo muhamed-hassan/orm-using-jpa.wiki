@@ -38,3 +38,21 @@
     </tr>
   </tbody>
 </table>
+
+# Date and time data types
+
+<table>
+  <thead>
+    <tr>
+      <th>Java data type</th>
+      <th>MySQL column type</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>java.util.Date</td>
+      <td>DATETIME</td>
+    </tr>
+  </tbody>
+</table>
+
