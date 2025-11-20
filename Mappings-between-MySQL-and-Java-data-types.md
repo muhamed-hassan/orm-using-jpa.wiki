@@ -56,3 +56,24 @@
   </tbody>
 </table>
 
+# BLOB and TEXT types
+
+<table>
+  <thead>
+    <tr>
+      <th>Java data type</th>
+      <th>MySQL column type</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>String</td>
+      <td>TEXT</td>
+    </tr>
+    <tr>
+      <td>byte[]</td>
+      <td>BLOB</td>
+    </tr>
+  </tbody>
+</table>
+
