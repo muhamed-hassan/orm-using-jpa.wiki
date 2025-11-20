@@ -21,7 +21,7 @@ Happy learning 😉
     - [Table](https://en.wikipedia.org/wiki/Table_(database)) => [@Table](https://docs.oracle.com/javaee/7/api/javax/persistence/Table.html), [@Entity](https://docs.oracle.com/javaee/7/api/javax/persistence/Entity.html)
       - [Primary key](https://en.wikipedia.org/wiki/Primary_key) => [@Id](https://docs.oracle.com/javaee/6/api/javax/persistence/Id.html), [@GeneratedValue](https://docs.oracle.com/javaee/7/api/javax/persistence/GeneratedValue.html)(strategy = GenerationType.IDENTITY)
       - Basic attributes => [@Column](https://docs.oracle.com/javaee/7/api/javax/persistence/Column.html)
-        - Nice to re-check [data types](https://en.wikipedia.org/wiki/Data_type) and [mappings between MySQL and Java data types](https://github.com/muhamed-hassan/orm-using-jpa/wiki/Mappings-between-MySQL-and-Java-data-types)
+        - [Mappings between MySQL and Java data types](https://github.com/muhamed-hassan/orm-using-jpa/wiki/Mappings-between-MySQL-and-Java-data-types)
       - Embeddables => [@Embeddable](https://docs.oracle.com/javaee/7/api/javax/persistence/Embeddable.html), [@Embedded](https://docs.oracle.com/javaee/7/api/javax/persistence/Embedded.html) 
     - [Relationship](https://en.wikipedia.org/wiki/Relation_(database)) -> (Unidirectional association usage is **preferred** because of its low overhead and it covers most of use cases based on your design. DO NOT FUCKEN [OVER-ENGINEER](https://en.wikipedia.org/wiki/Overengineering) anything, follow [KISS](https://en.wikipedia.org/wiki/KISS_principle) as much as you can)
       - [Foreign key](https://en.wikipedia.org/wiki/Foreign_key)
