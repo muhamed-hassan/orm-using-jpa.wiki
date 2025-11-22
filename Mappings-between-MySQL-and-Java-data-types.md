@@ -56,7 +56,7 @@
   </tbody>
 </table>
 
-# BLOB and TEXT types
+# Text types
 
 <table>
   <thead>
@@ -68,11 +68,7 @@
   <tbody>
     <tr>
       <td>String</td>
-      <td>TEXT</td>
-    </tr>
-    <tr>
-      <td>byte[]</td>
-      <td>BLOB</td>
+      <td>VARCHAR(n) where n is the number of characters that will be stored</td>
     </tr>
   </tbody>
 </table>
