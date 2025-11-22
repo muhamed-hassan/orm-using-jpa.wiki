@@ -53,6 +53,6 @@ Happy learning 😉
     - Java EE framework environment
       - Configuring [persistence.xml](https://github.com/muhamed-hassan/orm-using-jpa/wiki/persistence.xml-example) to be able to inject the [EntityManager](https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html) later via [@PersistenceContext](https://docs.oracle.com/javaee/7/api/javax/persistence/PersistenceContext.html)
     - Spring framework environment
-      - Configuring applicationContext.xml to be able to inject the [EntityManager](https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html) later via @Autowired
+      - Configuring [applicationContext.xml](https://docs.spring.io/spring-framework/docs/4.2.x/spring-framework-reference/html/xsd-configuration.html) to be able to inject the [EntityManager](https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html) later via @Autowired
       - Spring Boot environment
         - Configuring [application.properties](https://github.com/muhamed-hassan/orm-using-jpa/wiki/application.properties-example) to be able to inject the [EntityManager](https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html) later via @Autowired
