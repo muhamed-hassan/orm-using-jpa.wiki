@@ -4,6 +4,8 @@
 
 # References:
 
+* [Understanding JPA 2.2 Java Persistence API](https://github.com/user-attachments/files/24014568/Understanding_JPA_2_2_Java_Persistence_API.pdf)
+
 * [JPA 2.0](https://github.com/user-attachments/files/23625944/JPA.2.0.pdf)
 
 * [ObjectDB](https://www.objectdb.com)
