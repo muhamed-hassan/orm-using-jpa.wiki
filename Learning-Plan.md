@@ -23,6 +23,8 @@ Happy learning 😉
       - Basic attributes => [@Column](https://docs.oracle.com/javaee/7/api/javax/persistence/Column.html)
         - [Mappings between MySQL and Java data types](https://github.com/muhamed-hassan/orm-using-jpa/wiki/Mappings-between-MySQL-and-Java-data-types)
       - Embeddables => [@Embeddable](https://docs.oracle.com/javaee/7/api/javax/persistence/Embeddable.html), [@Embedded](https://docs.oracle.com/javaee/7/api/javax/persistence/Embedded.html) 
+      - Make each element unique in a collection using its identifier (id field)
+        - Add the identifier into equals() and hashcode()
     - [Relationship](https://en.wikipedia.org/wiki/Relation_(database)) -> (Unidirectional association usage is **preferred** because of its low overhead and it covers most of use cases based on your design. DO NOT FUCKEN [OVER-ENGINEER](https://en.wikipedia.org/wiki/Overengineering) anything, follow [KISS](https://en.wikipedia.org/wiki/KISS_principle) as much as you can)
       - [Foreign key](https://en.wikipedia.org/wiki/Foreign_key)
       - Association types
