@@ -20,4 +20,9 @@ The JPA entity lifecycle consists of four states: transient, managed, detached, 
 
 * Managed to Removed: Calling entityManager.remove(entity) on a managed entity transitions it to the removed state.
 
-* Detached to Managed: You can reattach a detached entity and persist its changes by calling entityManager.merge(entity). 
+* Detached to Managed: You can reattach a detached entity and persist its changes by calling entityManager.merge(entity).
+
+***
+***
+
+![373945557-d30f91cc-dd57-4777-9b78-36705d87e06c](https://github.com/user-attachments/assets/a7e0bde2-f906-44cf-af6e-941c43cf06da)
