@@ -61,7 +61,7 @@ Happy learning 😉
                                                    .setParameter("paramN", paramN_Value)
                                                    .setFirstResult(pageIndex) // zero based index that is used with pagination
 				                   .setMaxResults(pageSize) // limits selected data 
-				                   .getSingleResult();
+				                   .getResultList();
           ```
 
 * Lesson 4
@@ -71,6 +71,26 @@ Happy learning 😉
         - What is a managed entity?
         - [What is the entity life cycle?](https://github.com/muhamed-hassan/orm-using-jpa/wiki/Entity-lifecycle)
     - [What is a DB transaction?](https://en.wikipedia.org/wiki/Database_transaction)
+    - UPDATE
+      - ```
+        String jpqlUpdate = "UPDATE Entity entity " +
+                            "SET    entity.field_1 = :param1, ... ";
+        entityManager.createQuery(jpqlUpdate)
+                     .setParameter("param1", param1_Value)
+                     ...
+                     .setParameter("paramN", paramN_Value)
+	             .executeUpdate();
+        ```
+    - DELETE
+      - ```
+        String jpqlDelete = "DELETE FROM Entity entity " +
+                            "WHERE  entity.field_1 = :param1, ... ";
+        entityManager.createQuery(jpqlDelete)
+                     .setParameter("param1", param1_Value)
+                     ...
+                     .setParameter("paramN", paramN_Value)
+	             .executeUpdate();
+        ```
 
 * Lesson 5
   - Application configuration:
