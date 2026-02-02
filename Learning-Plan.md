@@ -39,18 +39,29 @@ Happy learning 😉
 * Lesson 3
   - Data READ
     - Querying data via [JPQL](https://en.wikipedia.org/wiki/Jakarta_Persistence_Query_Language)
-      - Get single result:
+      - Selecting single record:
         - ```
-          String jpqlQuery = "SELECT entity " +
+          String jpqlQuery = "SELECT entity.field_1, entity.field_2 " +
                              "FROM   Entity entity " +
                              "WHERE  entity.field_1 = :param1 ..."
-          T result = entityManager.createQuery(jpqlQuery, T.class)
-				  .setParameter("param1", param1_Value)
-                                  ...
-                                  .setParameter("paramN", paramN_Value)
-                                  .setFirstResult(pageIndex) // zero based index that is used with pagination
-				  .setMaxResults(pageSize) // limits selected data 
-				  .getSingleResult();
+          Object[] rawRecord = entityManager.createQuery(jpqlQuery, Object[].class)
+				            .setParameter("param1", param1_Value)
+                                            ...
+                                            .setParameter("paramN", paramN_Value)
+				            .getSingleResult();
+          ```
+      - Selecting multiple records:
+        - ```
+          String jpqlQuery = "SELECT entity.field_1, entity.field_2 " +
+                             "FROM   Entity entity " +
+                             "WHERE  entity.field_1 = :param1 ..."
+          List<Object[]> rawRecords = entityManager.createQuery(jpqlQuery, Object[].class)
+				                   .setParameter("param1", param1_Value)
+                                                   ...
+                                                   .setParameter("paramN", paramN_Value)
+                                                   .setFirstResult(pageIndex) // zero based index that is used with pagination
+				                   .setMaxResults(pageSize) // limits selected data 
+				                   .getSingleResult();
           ```
 
 * Lesson 4
