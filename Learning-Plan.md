@@ -37,8 +37,41 @@ Happy learning 😉
           - [@JoinTable](https://docs.oracle.com/javaee/7/api/javax/persistence/JoinTable.html)( name = "<NAME_OF_THE_JOIN_TABLE>", joinColumns = @JoinColumn(name = "<FK_TO_THE_1ST_TABLE>", referencedColumnName = "<ID_OF_THE_1ST_TABLE>"), inverseJoinColumns = @JoinColumn(name = "<FK_TO_THE_2ND_TABLE>", referencedColumnName = "<ID_OF_THE_2ND_TABLE>") )
 
 * Lesson 3
+  - What is JPQL?
+    - Query structure
+      - SELECT
+        - ```
+          SELECT ... 
+          FROM ...
+          [WHERE ...]
+          [GROUP BY ...] 
+          [HAVING ...]
+          [ORDER BY ...]
+          ``` 
+      - UPDATE
+        - ```
+          UPDATE ... 
+          SET ... 
+          [WHERE ...]
+          ```
+      - DELETE
+        - ```
+          DELETE FROM ... 
+          [WHERE ...]
+          ```
+    - Query expressions
+      - Navigation operator (.) in entity to get a field
+      - Arithmetic operators
+        - *, /, +, -
+      - Comparison operators
+        - =, <>, <, <=, >, >=, IS [NOT] NULL, [NOT] BETWEEN
+      - Collection operators: [NOT] IN, IS [NOT] EMPTY, [NOT] MEMBER [OF]
+      - String operators: [NOT] LIKE
+      - Logical operators: AND, OR, and NOT
+
+* Lesson 4
   - Data READ
-    - Querying data via [JPQL](https://en.wikipedia.org/wiki/Jakarta_Persistence_Query_Language)
+    - Querying data via JPQL
       - Selecting the entire entity
         - Selecting single record:
           - ```
@@ -92,7 +125,7 @@ Happy learning 😉
 				                 .getResultList();
             ```
 
-* Lesson 4
+* Lesson 5
   - Data WRITE
     - Persisting data via (insert, update, delete)
       - What is the persistence context?
@@ -121,7 +154,7 @@ Happy learning 😉
 	             .executeUpdate();
         ```
 
-* Lesson 5
+* Lesson 6
   - Application configuration:
     - Java EE framework environment
       - Configuring [persistence.xml](https://github.com/muhamed-hassan/orm-using-jpa/wiki/persistence.xml-example) to be able to inject the [EntityManager](https://docs.oracle.com/javaee/7/api/javax/persistence/EntityManager.html) later via [@PersistenceContext](https://docs.oracle.com/javaee/7/api/javax/persistence/PersistenceContext.html)
