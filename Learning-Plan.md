@@ -86,7 +86,7 @@ Happy learning 😉
                                              .setParameter("paramN", paramN_Value)
 				             .getSingleResult();
             ```
-        - Selecting multiple records:
+        - Selecting multiple records with pagination:
           - ```      
             String jpqlQuery = "SELECT entity " +
                                "FROM   Entity entity " +
@@ -112,7 +112,7 @@ Happy learning 😉
                                            .setParameter("paramN", paramN_Value)
 				           .getSingleResult();
             ```
-        - Selecting multiple records:
+        - Selecting multiple records with pagination:
           - ```
             String jpqlQuery = "SELECT entity.field_1 [, entity.field_2 ...] " +
                                "FROM   Entity entity " +
