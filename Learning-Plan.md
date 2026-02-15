@@ -127,32 +127,33 @@ Happy learning 😉
 
 * Lesson 5
   - Data WRITE
-    - Persisting data via (insert, update, delete)
-      - What is the persistence context?
-        - What is a managed entity?
-        - [What is the entity life cycle?](https://github.com/muhamed-hassan/orm-using-jpa/wiki/Entity-lifecycle)
     - [What is a DB transaction?](https://en.wikipedia.org/wiki/Database_transaction)
-    - UPDATE
-      - ```
-        String jpqlUpdate = "UPDATE Entity entity " +
-                            "SET    entity.field_1 = :param1, ... " +
-                            "WHERE  entity.field_1 = :param1, ... ";
-        entityManager.createQuery(jpqlUpdate)
-                     .setParameter("param1", param1_Value)
-                     ...
-                     .setParameter("paramN", paramN_Value)
-	             .executeUpdate();
-        ```
-    - DELETE
-      - ```
-        String jpqlDelete = "DELETE FROM Entity entity " +
-                            "WHERE  entity.field_1 = :param1, ... ";
-        entityManager.createQuery(jpqlDelete)
-                     .setParameter("param1", param1_Value)
-                     ...
-                     .setParameter("paramN", paramN_Value)
-	             .executeUpdate();
-        ```
+    - Write operations:
+      - Persisting data 
+        - ```
+          entityManager.persist(newEntity); // id is not created yet
+          ```
+      - UPDATE
+        - ```
+          String jpqlUpdate = "UPDATE Entity entity " +
+                              "SET    entity.field_1 = :param1 ... " +
+                              "WHERE  entity.field_1 = :param1 ...";
+          entityManager.createQuery(jpqlUpdate)
+                       .setParameter("param1", param1_Value)
+                       ...
+                       .setParameter("paramN", paramN_Value)
+	               .executeUpdate();
+          ```
+      - DELETE
+        - ```
+          String jpqlDelete = "DELETE FROM Entity entity " +
+                              "WHERE  entity.field_1 = :param1 ... ";
+          entityManager.createQuery(jpqlDelete)
+                       .setParameter("param1", param1_Value)
+                       ...
+                       .setParameter("paramN", paramN_Value)
+	               .executeUpdate();
+          ```
 
 * Lesson 6
   - Application configuration:
