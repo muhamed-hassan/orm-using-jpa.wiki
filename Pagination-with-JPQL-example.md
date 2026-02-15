@@ -6,21 +6,21 @@
 int firstElementIndex = pageIndex * pageSize;
 
 if (result.isEmpty()) {
-	        throw new DataNotFoundException();
-	    }
+    throw new DataNotFoundException();
+}
 		
-	    String countQuery = "SELECT COUNT(*) " + 
-		                "FROM   Entity entity";
+String countQuery = "SELECT COUNT(*) " + 
+                    "FROM   Entity entity";
 		
-	    long totalElements = entityManager.createQuery(countQuery, Long.class)
-						.getSingleResult();
+long totalElements = entityManager.createQuery(countQuery, Long.class)
+  				  .getSingleResult();
 		
-	    int totalPages = (int) Math.ceil((totalElements * 1.0) / pageSize);		
-	    boolean isFirstPage = (pageIndex == 0);
-	    boolean isLastPage = ((pageIndex + 1) == totalPages);
+int totalPages = (int) Math.ceil((totalElements * 1.0) / pageSize);		
+boolean isFirstPage = (pageIndex == 0);
+boolean isLastPage = ((pageIndex + 1) == totalPages);
 		
-	    Page page = new Page(); // custom class to wrap the retrieved data properly 
-	    page.setData(result);
-	    page.setFirstPage(isFirstPage);
-	    page.setLastPage(isLastPage);
+Page page = new Page(); // custom class to wrap the retrieved data properly 
+page.setData(result);
+page.setFirstPage(isFirstPage);
+page.setLastPage(isLastPage);
 ```
