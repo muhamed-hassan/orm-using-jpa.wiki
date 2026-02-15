@@ -86,17 +86,17 @@ Happy learning 😉
 				             .getSingleResult();
             ```
         - Selecting multiple records:
-          - ```
+          - ```      
             String jpqlQuery = "SELECT entity " +
                                "FROM   Entity entity " +
-                               "WHERE  entity.field_1 = :param1 ..."
+                               "WHERE  entity.field_1 = :param1 ...";
             List<EntityType> result = entityManager.createQuery(jpqlQuery, EntityType.class)
 				                   .setParameter("param1", param1_Value)
                                                    ...
                                                    .setParameter("paramN", paramN_Value)
-                                                   .setFirstResult(pageIndex) // zero based index that is used with pagination
-				                   .setMaxResults(pageSize) // limits selected data 
-				                   .getResultList();
+                                                   .setFirstResult(pageIndex)
+				                   .setMaxResults(pageSize)
+				                   .getResultList();            
             ```
       - Selecting certain fields of an entity
         - Selecting single record:
@@ -115,13 +115,13 @@ Happy learning 😉
           - ```
             String jpqlQuery = "SELECT entity.field_1 [, entity.field_2 ...] " +
                                "FROM   Entity entity " +
-                               "WHERE  entity.field_1 = :param1 ..."
+                               "WHERE  entity.field_1 = :param1 ...";
             List<Object[]> result = entityManager.createQuery(jpqlQuery, Object[].class)
 				                 .setParameter("param1", param1_Value)
                                                  ...
                                                  .setParameter("paramN", paramN_Value)
-                                                 .setFirstResult(pageIndex) // zero based index that is used with pagination
-				                 .setMaxResults(pageSize) // limits selected data 
+                                                 .setFirstResult(pageIndex)
+				                 .setMaxResults(pageSize)
 				                 .getResultList();
             ```
 
