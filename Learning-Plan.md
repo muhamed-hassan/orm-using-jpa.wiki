@@ -40,14 +40,39 @@ Happy learning 😉
   - Data READ
     - Querying data via [JPQL](https://en.wikipedia.org/wiki/Jakarta_Persistence_Query_Language)
       - Selecting the entire entity
-        - TODO
+        - Selecting single record:
+          - ```
+            String jpqlQuery = "SELECT entity " +
+                               "FROM   Entity entity " +
+                               "WHERE  entity.id = :idParam [AND entity.field_1 = :param1 ...]"
+            EntityType entityType = entityManager.createQuery(jpqlQuery, EntityType.class)
+                                                 .setParameter("idParam", idValue)
+				                 .setParameter("param1", param1_Value)
+                                                 ...
+                                                 .setParameter("paramN", paramN_Value)
+				                 .getSingleResult();
+            ```
+        - Selecting multiple records:
+          - ```
+            String jpqlQuery = "SELECT entity.field_1, entity.field_2 " +
+                               "FROM   Entity entity " +
+                               "WHERE  entity.field_1 = :param1 ..."
+            List<Object[]> rawRecords = entityManager.createQuery(jpqlQuery, Object[].class)
+				                     .setParameter("param1", param1_Value)
+                                                     ...
+                                                     .setParameter("paramN", paramN_Value)
+                                                     .setFirstResult(pageIndex) // zero based index that is used with pagination
+				                     .setMaxResults(pageSize) // limits selected data 
+				                     .getResultList();
+            ```
       - Selecting certain fields of an entity
         - Selecting single record:
           - ```
             String jpqlQuery = "SELECT entity.field_1, entity.field_2 " +
                                "FROM   Entity entity " +
-                               "WHERE  entity.field_1 = :param1 ..."
+                               "WHERE  entity.id = :idParam [AND entity.field_1 = :param1 ...]"
             Object[] rawRecord = entityManager.createQuery(jpqlQuery, Object[].class)
+                                              .setParameter("idParam", idValue)
 				              .setParameter("param1", param1_Value)
                                               ...
                                               .setParameter("paramN", paramN_Value)
