@@ -68,6 +68,7 @@ Happy learning 😉
       - Collection operators: [NOT] IN, IS [NOT] EMPTY, [NOT] MEMBER [OF]
       - String operators: [NOT] LIKE
       - Logical operators: AND, OR, and NOT
+    - [Pagination with JPQL example](https://github.com/muhamed-hassan/orm-using-jpa/wiki/Pagination-with-JPQL-example)
 
 * Lesson 4
   - Data READ
