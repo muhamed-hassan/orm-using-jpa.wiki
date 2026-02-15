@@ -5,6 +5,9 @@
  */ 
 int firstElementIndex = pageIndex * pageSize;
 
+// <add jpql query here>
+// <retrieve the result here>
+
 if (result.isEmpty()) {
     throw new DataNotFoundException();
 }
