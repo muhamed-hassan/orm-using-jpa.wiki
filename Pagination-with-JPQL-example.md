@@ -22,7 +22,7 @@ int totalPages = (int) Math.ceil((totalElements * 1.0) / pageSize);
 boolean isFirstPage = (pageIndex == 0);
 boolean isLastPage = ((pageIndex + 1) == totalPages);
 		
-Page page = new Page(); // custom class to wrap the retrieved data properly 
+Page<RecordType> page = new Page<RecordType>(); // custom class to wrap the retrieved data properly 
 page.setData(result);
 page.setFirstPage(isFirstPage);
 page.setLastPage(isLastPage);
@@ -35,19 +35,19 @@ package app.persistence.entities;
 
 import java.util.List;
 
-public class Page {
+public class Page<T> {
 	
-	private List<Object[]> data;
+	private List<T> data;
 	
 	private boolean firstPage;
 	
 	private boolean lastPage;
 
-	public List<Object[]> getData() {
+	public List<T> getData() {
 		return data;
 	}
 
-	public void setData(List<Object[]> data) {
+	public void setData(List<T> data) {
 		this.data = data;
 	}
 
