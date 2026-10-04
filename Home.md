@@ -60,9 +60,9 @@ Is to qualify yourself using paper and pen as much as you can before start apply
 
 This example focuses on the persistence layer of the application.
 
-### persistence layer of bank_xyz application:
+### persistence layer of [bank_xyz application](https://github.com/muhamed-hassan/bank_xyz):
 
-* Mapped JPA entities
+* [Mapped JPA entities](https://github.com/muhamed-hassan/bank_xyz/tree/master/src/main/java/app/persistence/entities)
 
-* Repository for each primary entity
+* [Repository for each primary entity](https://github.com/muhamed-hassan/bank_xyz/tree/master/src/main/java/app/persistence/repositories)
 
