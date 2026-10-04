@@ -38,9 +38,27 @@ Is to qualify yourself using paper and pen as much as you can before start apply
 
 ***
 
+* MySQL driver library.
+  - ```
+    <dependency>
+        <groupId>mysql</groupId>
+        <artifactId>mysql-connector-java</artifactId>
+    </dependency>
+    ```
+
+* Used ORM library from spring-framework.
+  - ```
+    <dependency>
+        <groupId>org.springframework.boot</groupId>
+        <artifactId>spring-boot-starter-data-jpa</artifactId>
+    </dependency>
+    ```
+
+***
+
 # Real world example utilizing spring-framework:
 
-* Used [library](https://docs.spring.io/spring-data/jpa/reference/jpa.html) from spring-framework.
+
 
 * JPA implemented in this [repository](https://github.com/muhamed-hassan/customer-service-api)
   - [How **MySQL driver** is added besides **spring-boot-starter-data-jpa** library into the project](https://github.com/muhamed-hassan/customer-service-api/blob/master/pom.xml)
