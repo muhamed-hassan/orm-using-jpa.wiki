@@ -46,13 +46,18 @@ Is to qualify yourself using paper and pen as much as you can before start apply
     </dependency>
     ```
 
-* Used ORM library from spring-framework.
-  - ```
-    <dependency>
-        <groupId>org.springframework.boot</groupId>
-        <artifactId>spring-boot-starter-data-jpa</artifactId>
-    </dependency>
-    ```
+* You do not have to include any ORM library when working with Java EE framework, because JPA is already included.
+
+* If you're working with spring-framework, you have the below 2 options:
+  - old way
+    - TODO
+  - new way using spring-boot (just include the below dependency in your pom.xml)
+    - ```
+      <dependency>
+          <groupId>org.springframework.boot</groupId>
+          <artifactId>spring-boot-starter-data-jpa</artifactId>
+      </dependency>
+      ```
 
 ***
 
