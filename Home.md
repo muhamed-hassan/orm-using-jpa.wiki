@@ -50,7 +50,13 @@ Is to qualify yourself using paper and pen as much as you can before start apply
 
 * If you're working with spring-framework, you have the below 2 options:
   - old way
-    - TODO
+    - ```
+      <dependency>
+          <groupId>org.springframework.data</groupId>
+          <artifactId>spring-data-jpa</artifactId>
+          <version>[USED_SPRING_VERSION]</version>
+      </dependency>
+      ```
   - new way using spring-boot (just include the below dependency in your pom.xml)
     - ```
       <dependency>
