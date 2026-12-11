@@ -35,6 +35,11 @@ Happy learning 😉
         - Mapping of many-to-many-relationship [bridge table]
           - [@ManyToMany](https://docs.oracle.com/javaee/7/api/javax/persistence/ManyToMany.html), 
           - [@JoinTable](https://docs.oracle.com/javaee/7/api/javax/persistence/JoinTable.html)( name = "<NAME_OF_THE_JOIN_TABLE>", joinColumns = @JoinColumn(name = "<FK_TO_THE_1ST_TABLE>", referencedColumnName = "<ID_OF_THE_1ST_TABLE>"), inverseJoinColumns = @JoinColumn(name = "<FK_TO_THE_2ND_TABLE>", referencedColumnName = "<ID_OF_THE_2ND_TABLE>") )
+    - Inheritance mapping strategy 
+      - Joined Table (InheritanceType.JOINED)
+        - The base class and all the subclasses have their own database tables and fetching a subclass entity requires a join with the parent table as well.
+        - Parent class is an abstract one that is annotated with [@Inheritance](https://docs.oracle.com/javaee/7/api/javax/persistence/Inheritance.html)(strategy = InheritanceType.JOINED)
+        - Children classes are concrete ones that are annotated with [@PrimaryKeyJoinColumn](https://docs.oracle.com/javaee/7/api/javax/persistence/PrimaryKeyJoinColumn.html)(name = "child_id that refers to the PK of the parent in a form of FK")
 
 * Lesson 3
   - What is JPQL?
